@@ -7,10 +7,9 @@ import Logo from '../assets/images/logo.png';
 const Footer = ({ showBackToTop, scrollToTop }) => {
   const navigate = useNavigate();
 
-  // Scroll to top after navigating
+  // Scrolling back to the top is handled globally by <ScrollToTop />.
   const handleNavigation = (path) => {
     navigate(path);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (

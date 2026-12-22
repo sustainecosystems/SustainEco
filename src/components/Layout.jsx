@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
+import ScrollToTop from './ScrollToTop';
 
 const Layout = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -27,7 +28,8 @@ const Layout = () => {
 
   return (
     <div className="font-sans text-gray-900 overflow-x-hidden">
-      <Header 
+      <ScrollToTop />
+      <Header
         scrolled={scrolled} 
         isMenuOpen={isMenuOpen} 
         setIsMenuOpen={setIsMenuOpen} 
