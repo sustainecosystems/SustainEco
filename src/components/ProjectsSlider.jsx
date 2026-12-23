@@ -105,7 +105,7 @@ const ProjectsSection = () => {
                   className="bg-gradient-to-br from-emerald-50 to-indigo-50 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all hover-scale border-2 border-transparent hover:border-emerald-200"
                 >
                   <div
-                    className={`w-full h-48 rounded-xl mb-4 flex items-center justify-center overflow-hidden ${project?.logo_url ? 'cursor-zoom-in' : 'bg-brand-diag'}`}
+                    className={`w-full h-48 rounded-xl mb-4 flex items-center justify-center overflow-hidden ${project?.logo_url ? 'cursor-pointer' : 'bg-brand-diag'}`}
                     onClick={() =>
                       project?.logo_url &&
                       setPreview({

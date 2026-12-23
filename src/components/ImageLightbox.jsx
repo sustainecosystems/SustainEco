@@ -54,7 +54,7 @@ const ImageLightbox = ({ src, alt, caption, onClose }) => {
           role="dialog"
           aria-modal="true"
           aria-label={alt || 'Image preview'}
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-8 cursor-zoom-out"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-8 cursor-pointer"
         >
           <button
             type="button"

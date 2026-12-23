@@ -2,6 +2,7 @@ import React, { useRef, useState } from 'react';
 // eslint-disable-next-line no-unused-vars
 import { motion, useInView } from 'framer-motion';
 import { CheckCircle } from 'lucide-react';
+import ImageLightbox from './ImageLightbox';
 
 const LOCAL_SERVICE_IMAGES = {
   solidWaste: new URL(
@@ -348,6 +349,7 @@ const CoreServicesSection = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.05 });
   const [servicesDetails] = useState(services);
+  const [preview, setPreview] = useState(null);
 
   return (
     <section
@@ -386,7 +388,16 @@ const CoreServicesSection = () => {
               className="bg-white rounded-xl sm:rounded-2xl shadow-md hover:shadow-lg transition-all group overflow-hidden border border-gray-100 flex flex-col"
             >
               {/* Image */}
-              <div className="relative">
+              <div
+                className="relative cursor-pointer"
+                onClick={() =>
+                  setPreview({
+                    src: service.image,
+                    alt: service.title,
+                    caption: service.title,
+                  })
+                }
+              >
                 <img
                   src={service.image}
                   alt={service.title}
@@ -428,6 +439,13 @@ const CoreServicesSection = () => {
           ))}
         </div>
       </div>
+
+      <ImageLightbox
+        src={preview?.src}
+        alt={preview?.alt}
+        caption={preview?.caption}
+        onClose={() => setPreview(null)}
+      />
     </section>
   );
 };

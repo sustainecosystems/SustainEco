@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+// eslint-disable-next-line no-unused-vars
 import { motion } from 'framer-motion';
 import { Briefcase, MapPin, Building2, CalendarDays } from 'lucide-react';
 import { PROJECTS } from '../data/projects';
@@ -46,7 +47,7 @@ const ProjectsSection = () => {
                 {/* Project Image/Logo */}
                 <div
                   className={`relative h-48 sm:h-56 bg-white flex items-center justify-center overflow-hidden ${
-                    project.logo_url ? 'cursor-zoom-in' : ''
+                    project.logo_url ? 'cursor-pointer' : ''
                   }`}
                   onClick={() =>
                     project.logo_url &&
