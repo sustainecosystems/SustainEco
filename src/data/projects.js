@@ -42,6 +42,10 @@ const IMAGES = {
     '../assets/images/Material Recovery Facility Site Visit & EHS Audit.jpg',
     import.meta.url,
   ).href,
+  wasteOperationsApp: new URL(
+    '../assets/images/Waste Operations Tracking System.png',
+    import.meta.url,
+  ).href,
   wasteCollectionApp: new URL(
     '../assets/images/Waste Collection Request Application.png',
     import.meta.url,
@@ -151,7 +155,7 @@ export const PROJECTS = [
     location: 'NCT of Delhi',
     client: 'Chintan Environmental Research and Action Group',
     timeline: 'Nov 2026 – Present',
-    logo_url: null,
+    logo_url: IMAGES.wasteOperationsApp,
   },
   {
     id: 11,

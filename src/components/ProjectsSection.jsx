@@ -1,10 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Briefcase, MapPin, Building2, CalendarDays } from 'lucide-react';
 import { PROJECTS } from '../data/projects';
+import ImageLightbox from './ImageLightbox';
 
 const ProjectsSection = () => {
   const projects = PROJECTS;
+  const [preview, setPreview] = useState(null);
 
   return (
     <section id="projects" className="py-12 sm:py-16 md:py-20 bg-gradient-to-b from-white to-gray-50">
@@ -42,7 +44,19 @@ const ProjectsSection = () => {
                 className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all overflow-hidden border border-gray-100 group"
               >
                 {/* Project Image/Logo */}
-                <div className="relative h-48 sm:h-56 bg-white flex items-center justify-center overflow-hidden">
+                <div
+                  className={`relative h-48 sm:h-56 bg-white flex items-center justify-center overflow-hidden ${
+                    project.logo_url ? 'cursor-zoom-in' : ''
+                  }`}
+                  onClick={() =>
+                    project.logo_url &&
+                    setPreview({
+                      src: project.logo_url,
+                      alt: project.title,
+                      caption: project.title,
+                    })
+                  }
+                >
                   {project.logo_url ? (
                     <img
                       src={project.logo_url}
@@ -97,6 +111,13 @@ const ProjectsSection = () => {
           </div>
         )}
       </div>
+
+      <ImageLightbox
+        src={preview?.src}
+        alt={preview?.alt}
+        caption={preview?.caption}
+        onClose={() => setPreview(null)}
+      />
     </section>
   );
 };

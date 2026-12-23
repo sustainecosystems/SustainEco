@@ -1,11 +1,14 @@
 import React, { useState, useEffect, useRef } from 'react';
+// eslint-disable-next-line no-unused-vars
 import { motion, useInView } from 'framer-motion';
 import { Recycle, ChevronLeft, ChevronRight, MapPin, Building2, CalendarDays } from 'lucide-react';
 import { PROJECTS } from '../data/projects';
 import FadeInSection from './FadeInSection';
+import ImageLightbox from './ImageLightbox';
 
 const ProjectsSection = () => {
   const [projects] = useState(PROJECTS);
+  const [preview, setPreview] = useState(null);
 
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
@@ -102,7 +105,15 @@ const ProjectsSection = () => {
                   className="bg-gradient-to-br from-emerald-50 to-indigo-50 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all hover-scale border-2 border-transparent hover:border-emerald-200"
                 >
                   <div
-                    className={`w-full h-48 rounded-xl mb-4 flex items-center justify-center overflow-hidden ${project?.logo_url ? '' : 'bg-brand-diag'}`}
+                    className={`w-full h-48 rounded-xl mb-4 flex items-center justify-center overflow-hidden ${project?.logo_url ? 'cursor-zoom-in' : 'bg-brand-diag'}`}
+                    onClick={() =>
+                      project?.logo_url &&
+                      setPreview({
+                        src: project.logo_url,
+                        alt: project.title,
+                        caption: project.title,
+                      })
+                    }
                   >
                     {project?.logo_url ? (
                       <img
@@ -160,6 +171,13 @@ const ProjectsSection = () => {
           </div>
         </div>
       </div>
+
+      <ImageLightbox
+        src={preview?.src}
+        alt={preview?.alt}
+        caption={preview?.caption}
+        onClose={() => setPreview(null)}
+      />
     </section>
   );
 };
