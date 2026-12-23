@@ -1,15 +1,14 @@
-import React, { useState } from 'react';
-import ImpactStoriesSection from '../components/ImpactStoriesSection';
+import React from 'react';
+import ServicesGlance from '../components/ServicesGlance';
+import CoreServicesSection from '../components/CoreService';
+import EngagementModels from '../components/EngagementModels';
 
 const Services = () => {
-  const [currentImpact, setCurrentImpact] = useState(0);
-
   return (
     <div className="pt-20">
-      <ImpactStoriesSection 
-        currentImpact={currentImpact} 
-        setCurrentImpact={setCurrentImpact} 
-      />
+      <ServicesGlance />
+      <CoreServicesSection />
+      <EngagementModels />
     </div>
   );
 };

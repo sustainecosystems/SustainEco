@@ -22,7 +22,7 @@ const STATIC_SLIDES = [
     id: 1,
     title: "Building Resilient, Sustainable Futures",
     description:
-      "We partner with organizations to design data-driven solutions that protect the planet and empower communities.",
+      "SustainEco Systems & Services Pvt. Ltd. — partnering for cleaner, smarter and more sustainable cities.",
     image_url:
       LOCAL_SLIDE_IMAGES["Building Resilient, Sustainable Futures"] ||
       "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80",
@@ -31,7 +31,7 @@ const STATIC_SLIDES = [
     id: 2,
     title: "Climate Action Through Innovation",
     description:
-      "From carbon strategy to circularity, we turn ambition into measurable impact with cutting-edge tools.",
+      "Integrated solid waste management, urban sanitation, e-waste and textile recycling, ESG and digital monitoring solutions.",
     image_url:
       LOCAL_SLIDE_IMAGES["Climate Action Through Innovation"] ||
       "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
@@ -40,7 +40,7 @@ const STATIC_SLIDES = [
     id: 3,
     title: "Collaborating For a Greener India",
     description:
-      "Our experts co-create programs with governments, NGOs, and enterprises across the country.",
+      "We work with Urban Local Bodies, government agencies, NGOs and private institutions across India.",
     image_url:
       LOCAL_SLIDE_IMAGES["Collaborating For a Greener India"] ||
       "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80",

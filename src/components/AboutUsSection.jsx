@@ -3,13 +3,15 @@ import { motion } from 'framer-motion';
 
 const STATIC_CONTENT = {
   title: 'Who We Are',
+  subtitle: 'Building Sustainable Cities, One System at a Time',
   description: [
-    'SustainEco Systems & Services is an environmental consultancy and project advisory firm dedicated to building sustainable, resilient, and resource-efficient urban and industrial systems. We work at the intersection of waste management, circular economy, and environmental sustainability, supporting governments, urban local bodies, industries, and development agencies with practical, data-driven solutions.',
-    'With a strong focus on implementation-oriented consulting, we specialize in baseline assessments, system design, process optimization, and technology-enabled monitoring solutions such as real-time IT dashboards for Solid Waste Management and Material Recovery Facilities. Our approach combines on-ground experience with analytical rigor to ensure that strategies are not only compliant with regulatory frameworks but are also operationally viable and scalable.',
-    'At SustainEco, we believe sustainability must translate into measurable outcomes. By integrating policy understanding, technical expertise, and digital tools, we help our clients improve environmental performance, enhance operational efficiency, and advance circular economy objectives.'
+    'SustainEco Systems & Services Pvt. Ltd. is a professionally managed environmental and sustainability consulting firm specialising in Integrated Solid Waste Management (ISWM), urban sanitation, e-waste and textile recycling, Environmental and Social Governance (ESG) assessments and digital monitoring solutions.',
+    'We collaborate with Urban Local Bodies, government agencies, NGOs and private sector institutions across India to deliver strategic, data-driven and implementation-ready solutions across the full sustainability and urban infrastructure value chain.'
   ],
   highlights: [
-    
+    'Strategic — Plans aligned with policy mandates and local priorities.',
+    'Data-Driven — Decisions grounded in field diagnostics and rigorous analysis.',
+    'Implementation-Ready — Practical solutions that progress from concept to execution.'
   ]
 };
 

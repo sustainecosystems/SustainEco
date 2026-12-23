@@ -1,30 +1,53 @@
 // Central list of SustainEco Systems & Services Pvt. Ltd. assignments.
 // Imported by both the Projects page grid and the home-page slider so the
 // two stay in sync.
+//
+// Each project uses its own uploaded photograph, named after the assignment.
+// These images are used for the Projects section only.
 
 const IMAGES = {
-  fieldSurvey: new URL(
-    '../assets/images/Baseline Assessment and IT Dashboard Development – Ayodhya City (Uttar Pradesh).jpeg',
+  solidWasteBaseline: new URL(
+    '../assets/images/Solid Waste Management Baseline Assessment.png',
     import.meta.url,
   ).href,
-  dashboard: new URL(
-    '../assets/images/GIS Mapping & Real-Time Data Dashboards.jpeg',
+  realTimeDashboard: new URL(
+    '../assets/images/Real-Time Waste Data IT Dashboard.png',
     import.meta.url,
   ).href,
-  hillTown: new URL(
-    '../assets/images/Detailed Project Report for Legacy Waste Remediation – Lansdowne Cantonment (Uttarakhand,.jpeg',
+  dprDakpatthar: new URL(
+    '../assets/images/DPR for Legacy Waste, Dakpatthar.png',
     import.meta.url,
   ).href,
-  riverTown: new URL(
-    '../assets/images/Waste Characterization Study – Haldwani Kathgodam Nagar Nigam (Uttarakhand, 2025).jpeg',
+  iccSurvey: new URL(
+    '../assets/images/ICC Cricket Fan Engagement Survey.jpg',
     import.meta.url,
   ).href,
-  dumpsite: new URL(
-    '../assets/images/Legacy Waste DPR – Makhdumpur, Meerut (Uttar Pradesh, 2023).jpeg',
+  dprGarur: new URL(
+    '../assets/images/DPR for Legacy Waste, Garur.png',
     import.meta.url,
   ).href,
-  collection: new URL(
-    '../assets/images/Waste Management & Circular Economy.jpeg',
+  integratedWasteBaseline: new URL(
+    '../assets/images/Integrated Waste Management Baseline Assessment.png',
+    import.meta.url,
+  ).href,
+  dprChamiyala: new URL(
+    '../assets/images/DPR for Legacy Waste, Chamiyala.png',
+    import.meta.url,
+  ).href,
+  recycledBins: new URL(
+    '../assets/images/Recycled Plastic Bin Supply.jpeg',
+    import.meta.url,
+  ).href,
+  mrfAudit: new URL(
+    '../assets/images/Material Recovery Facility Site Visit & EHS Audit.jpg',
+    import.meta.url,
+  ).href,
+  wasteCollectionApp: new URL(
+    '../assets/images/Waste Collection Request Application.png',
+    import.meta.url,
+  ).href,
+  mswCharacterisation: new URL(
+    '../assets/images/MSW Characterisation & Quantification Study.jpeg',
     import.meta.url,
   ).href,
 };
@@ -38,7 +61,7 @@ export const PROJECTS = [
     location: 'Ayodhya, Uttar Pradesh',
     client: 'Chintan Environmental Research and Action Group',
     timeline: 'Oct 2025 – Dec 2025',
-    logo_url: IMAGES.fieldSurvey,
+    logo_url: IMAGES.solidWasteBaseline,
   },
   {
     id: 2,
@@ -48,7 +71,7 @@ export const PROJECTS = [
     location: 'Ayodhya, Uttar Pradesh',
     client: 'Chintan Environmental Research and Action Group',
     timeline: 'Oct 2025 – Dec 2025',
-    logo_url: IMAGES.dashboard,
+    logo_url: IMAGES.realTimeDashboard,
   },
   {
     id: 3,
@@ -58,17 +81,17 @@ export const PROJECTS = [
     location: 'Vikasnagar, Uttarakhand',
     client: 'Green Infrastructure Solutions',
     timeline: 'Feb 2026 – Mar 2026',
-    logo_url: IMAGES.hillTown,
+    logo_url: IMAGES.dprDakpatthar,
   },
   {
     id: 4,
     title: 'ICC Cricket Fan Engagement Survey',
-    description: 'Consultancy services for a quantitative survey on ICC cricket fan engagement.',
+    description:
+      'Consultancy services for a quantitative survey on ICC cricket fan engagement.',
     location: 'United Arab Emirates & South Africa',
     client: 'Researchroma Analytics Private Limited',
     timeline: 'Mar 2026 – Apr 2026',
-    logo_url:
-      'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1200&q=80',
+    logo_url: IMAGES.iccSurvey,
   },
   {
     id: 5,
@@ -78,7 +101,7 @@ export const PROJECTS = [
     location: 'Bageshwar, Uttarakhand',
     client: 'Green Infrastructure Solutions',
     timeline: 'Mar 2026 – Apr 2026',
-    logo_url: IMAGES.riverTown,
+    logo_url: IMAGES.dprGarur,
   },
   {
     id: 6,
@@ -88,7 +111,7 @@ export const PROJECTS = [
     location: 'Nagpur, Maharashtra',
     client: 'Chintan Environmental Research and Action Group',
     timeline: 'Apr 2026 – Jun 2026',
-    logo_url: IMAGES.fieldSurvey,
+    logo_url: IMAGES.integratedWasteBaseline,
   },
   {
     id: 7,
@@ -98,7 +121,7 @@ export const PROJECTS = [
     location: 'Tehri Garhwal, Uttarakhand',
     client: 'Green Infrastructure Solutions',
     timeline: 'May 2026 – Jun 2026',
-    logo_url: IMAGES.hillTown,
+    logo_url: IMAGES.dprChamiyala,
   },
   {
     id: 8,
@@ -108,7 +131,7 @@ export const PROJECTS = [
     location: 'NCT of Delhi',
     client: 'Invainfra Private Limited',
     timeline: 'Oct 2026',
-    logo_url: IMAGES.collection,
+    logo_url: IMAGES.recycledBins,
   },
   {
     id: 9,
@@ -118,7 +141,7 @@ export const PROJECTS = [
     location: 'Lucknow, Uttar Pradesh',
     client: 'Manoj Garg',
     timeline: 'Nov 2026 – Present',
-    logo_url: IMAGES.dumpsite,
+    logo_url: IMAGES.mrfAudit,
   },
   {
     id: 10,
@@ -128,7 +151,7 @@ export const PROJECTS = [
     location: 'NCT of Delhi',
     client: 'Chintan Environmental Research and Action Group',
     timeline: 'Nov 2026 – Present',
-    logo_url: IMAGES.dashboard,
+    logo_url: null,
   },
   {
     id: 11,
@@ -138,8 +161,7 @@ export const PROJECTS = [
     location: 'Kolkata, West Bengal',
     client: 'JSB Growtech',
     timeline: 'Nov 2026 – Present',
-    logo_url:
-      'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80',
+    logo_url: IMAGES.mswCharacterisation,
   },
   {
     id: 12,
@@ -149,8 +171,7 @@ export const PROJECTS = [
     location: 'NCT of Delhi',
     client: 'Chintan Environmental Research and Action Group',
     timeline: 'Nov 2026 – Present',
-    logo_url:
-      'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80',
+    logo_url: IMAGES.wasteCollectionApp,
   },
 ];
 

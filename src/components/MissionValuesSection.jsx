@@ -3,13 +3,13 @@ import { motion } from 'framer-motion';
 import { Target, Award, CheckCircle } from 'lucide-react';
 import FadeInSection from './FadeInSection';
 
-const STATIC_MISSION = 'To drive sustainable development through innovative environmental solutions, empowering communities and organizations to build resilient, eco-friendly futures. We believe in the power of data, technology, and strategic planning to create lasting positive impact on our planet.';
+const STATIC_MISSION = 'We believe that enduring environmental progress is founded on sound evidence, pragmatic planning and committed partnership. Whether your objective is to strengthen municipal waste and sanitation services, prepare a project for funding or chart a pathway to lower carbon emissions, our team stands ready to work alongside you.';
 
 const STATIC_VALUES = [
-  'Innovation in sustainability and environmental protection',
-  'Data-driven decision making for measurable impact',
-  'Community engagement and collaborative solutions',
-  'Commitment to transparency and accountability',
+  'Cleaner cities and responsible resource use',
+  'Community participation in every programme we design',
+  'Women\u2019s empowerment and green livelihoods',
+  'Evidence-led decisions, grounded in field diagnostics',
 ];
 
 const MissionValuesSection = () => {
@@ -69,7 +69,7 @@ const MissionValuesSection = () => {
                 <Award className="text-white" size={28} />
               </motion.div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                Our Values
+                What We Stand For
               </h2>
               <ul className="space-y-2.5 sm:space-y-3 text-sm sm:text-base lg:text-lg text-gray-300">
                 {valuesContent.map((value, index) => (

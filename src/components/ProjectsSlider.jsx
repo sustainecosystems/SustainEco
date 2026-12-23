@@ -6,23 +6,6 @@ import FadeInSection from './FadeInSection';
 
 const ProjectsSection = () => {
   const [projects] = useState(PROJECTS);
-  // const projects = [
-  //   {
-  //     title: "Urban Waste Management System",
-  //     desc: "Comprehensive waste segregation and recycling initiative across 50+ cities",
-  //     bgClass: "bg-brand-diag"
-  //   },
-  //   {
-  //     title: "Climate Action Framework",
-  //     desc: "Strategic planning for carbon neutrality in metropolitan regions",
-  //     bgClass: "bg-brand-diag-alt"
-  //   },
-  //   {
-  //     title: "Water Conservation Program",
-  //     desc: "Innovative solutions for sustainable water resource management",
-  //     bgClass: "bg-brand-deep"
-  //   }
-  // ];
 
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.2 });
